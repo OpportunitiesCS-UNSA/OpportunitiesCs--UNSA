@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Hub - UNSA | Oportunidades y Movilidad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .unsa-red { color: #8a1c1c; }
+        .bg-unsa-red { background-color: #8a1c1c; }
+        .tab-active { border-bottom: 2px solid #8a1c1c; color: #8a1c1c; font-weight: bold; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fa-solid fa-laptop-code text-2xl unsa-red mr-2"></i>
+                    <span class="font-bold text-xl tracking-tight">CS Opportunities <span class="unsa-red">Hub</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="hover:text-red-700">Inicio</a>
+                    <a href="#tramites" class="hover:text-red-700">Trámites (Ranking)</a>
+                    <a href="#becas" class="hover:text-red-700">Becas & Movilidad</a>
+                    <a href="#laboral" class="hover:text-red-700">Mercado Laboral</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="inicio" class="pt-24 pb-12 bg-gray-100 text-center px-4">
+        <h1 class="text-4xl font-bold mb-4">Tu futuro en <span class="unsa-red">Ciencia de la Computación</span></h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            Centralizamos la información dispersa sobre becas, intercambios (Purdue, RPU) y el mercado laboral real de Arequipa para estudiantes de la UNSA.
+        </p>
+        <div class="mt-8 flex justify-center gap-4">
+            <a href="#tramites" class="bg-unsa-red text-white px-6 py-3 rounded-lg shadow hover:bg-red-800 transition">
+                <i class="fa-solid fa-file-contract mr-2"></i> Cómo sacar mi Ranking
+            </a>
+            <a href="#laboral" class="bg-white text-gray-800 border border-gray-300 px-6 py-3 rounded-lg shadow hover:bg-gray-50 transition">
+                Ver empleos actuales
+            </a>
+        </div>
+    </div>
+
+    <section id="tramites" class="max-w-5xl mx-auto py-16 px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900">Guía de Trámites: Certificado de 5to Superior</h2>
+            <p class="mt-2 text-gray-600">Requisito indispensable para becas. Información validada por la Dirección de Servicios Académicos (DSA).</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+            <div class="flex border-b">
+                <button onclick="switchTab('virtual')" id="btn-virtual" class="w-1/2 py-4 text-center hover:bg-gray-50 tab-active transition">
+                    <i class="fa-solid fa-wifi mr-2"></i> Trámite Virtual
+                </button>
+                <button onclick="switchTab('presencial')" id="btn-presencial" class="w-1/2 py-4 text-center hover:bg-gray-50 transition">
+                    <i class="fa-solid fa-building mr-2"></i> Trámite Presencial
+                </button>
+            </div>
+            
+            <div class="p-8">
+                <div id="content-virtual">
+                    <h3 class="font-bold text-xl mb-4">Proceso 100% Online</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="bg-blue-100 text-blue-800 font-bold px-2 py-1 rounded mr-3">1</span>
+                            <p>Realiza el pago de <strong>S/ 10.00</strong> (Constancia de Ranking) a través de <strong>UNSApay</strong> o Caja UNSA.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="bg-blue-100 text-blue-800 font-bold px-2 py-1 rounded mr-3">2</span>
+                            <p>Redacta una solicitud dirigida al <strong>DSA (Dirección de Servicios Académicos)</strong>.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="bg-blue-100 text-blue-800 font-bold px-2 py-1 rounded mr-3">3</span>
+                            <p>Envía un correo al DSA adjuntando: La solicitud y el recibo de pago digital.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="bg-green-100 text-green-800 font-bold px-2 py-1 rounded mr-3">Final</span>
+                            <p>Una vez validado, el certificado llegará a tu correo institucional.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="content-presencial" class="hidden">
+                    <h3 class="font-bold text-xl mb-4">Proceso en Campus</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="bg-orange-100 text-orange-800 font-bold px-2 py-1 rounded mr-3">1</span>
+                            <p>Paga <strong>S/ 10.00</strong> en Caja UNSA (Concepto: Constancia de Ranking).</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="bg-orange-100 text-orange-800 font-bold px-2 py-1 rounded mr-3">2</span>
+                            <p>Acércate a <strong>"Casa Verde"</strong> (Oficina DSA).</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="bg-orange-100 text-orange-800 font-bold px-2 py-1 rounded mr-3">3</span>
+                            <p>Presenta en ventanilla tu solicitud física y el recibo de pago original.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="becas" class="bg-gray-50 py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-10">Oportunidades de Movilidad e Intercambio</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="scholarships-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="laboral" class="max-w-6xl mx-auto py-16 px-4">
+        <div class="flex justify-between items-end mb-8">
+            <div>
+                <h2 class="text-3xl font-bold">Observatorio Laboral Arequipa (2025)</h2>
+                <p class="text-gray-600">Basado en ofertas reales para Ciencia de la Computación, Sistemas e Informática.</p>
+            </div>
+            <div class="bg-white p-2 rounded border shadow-sm hidden md:block">
+                <span class="text-xs font-bold uppercase text-gray-400 block mb-1">Tecnologías más demandadas</span>
+                <div class="flex gap-2">
+                    <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded font-bold">SQL</span>
+                    <span class="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded font-bold">Python</span>
+                    <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded font-bold">Power BI</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6" id="jobs-container">
+            </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <p class="text-gray-400">Proyecto de Responsabilidad Social y Extensión Universitaria</p>
+        <p class="font-bold">Facultad de Ciencia de la Computación - UNSA</p>
+        <p class="text-sm mt-2 text-gray-500">Basado en la investigación: "Becas, intercambios, movilidad y campo laboral"</p>
+        <p class="text-sm mt-2 text-gray-500">Preentado por: Yamil D.Ticona</p>
+    </footer>
+
+    <script>
+        // --- BASE DE DATOS LOCAL (Basada en tu documento) ---
+        const scholarships = [
+            {
+                title: "Universidad de Newcastle",
+                type: "Internacional (Australia)",
+                description: "Para estudiantes de Sudamérica. Descuento de hasta 10,000 AUD en matrícula. Incluye Ciencia de Datos e IA.",
+                req: "Pasaporte, Inglés, Secundaria completa o Licenciatura.",
+                tag: "Pregrado y Maestría"
+            },
+            {
+                title: "Beca Alianza del Pacífico",
+                type: "Intercambio (Latam)",
+                description: "Movilidad a Chile, Colombia o México. Perú tiene 225 cupos disponibles.",
+                req: "Ciclo 8-12, Tercio Superior, Idioma básico según destino.",
+                tag: "PRONABEC"
+            },
+            {
+                title: "Red Peruana de Universidades (RPU)",
+                type: "Nacional",
+                description: "Intercambio en PUCP, San Marcos, UNSAAC. Incluye comedor universitario si hay bajos recursos.",
+                req: "Matrícula vigente, Ser alumno regular, 5to Superior.",
+                tag: "Movilidad Nacional"
+            },
+            {
+                title: "PILA",
+                type: "Internacional (Latam)",
+                description: "Programa de Intercambio Académico Latinoamericano. Convenios recíprocos con universidades de la región.",
+                req: "Estudiantes de Pregrado.",
+                tag: "Convenio UNSA"
+            },
+             {
+                title: "Purdue University",
+                type: "Investigación",
+                description: "Convenio Nexus Arequipa para proyectos de agua, energía y medio ambiente.",
+                req: "Perfil investigador.",
+                tag: "EE.UU."
+            }
+        ];
+
+        const jobs = [
+            {
+                role: "Especialista de Datos (GCP-AWS)",
+                company: "Overall Strategy",
+                skills: ["SQL", "Python", "Power BI", "Cloud Architect"],
+                desc: "Experiencia de 2 años a más en Data Engineering.",
+                location: "Arequipa"
+            },
+            {
+                role: "Practicante Pre-Prof. Información",
+                company: "BCP",
+                skills: ["Excel Avanzado", "Power BI", "SQL Server", "Programación"],
+                desc: "Para estudiantes de 7mo y 8vo ciclo.",
+                location: "Remoto / Arequipa"
+            },
+            {
+                role: "Programador Odoo Senior",
+                company: "Insight Consultoría",
+                skills: ["Python", "PostgreSQL", "Odoo Framework", "Inglés Técnico"],
+                desc: "Creación y personalización de módulos complejos backend/frontend.",
+                location: "Arequipa"
+            },
+            {
+                role: "Desarrollador Fullstack",
+                company: "Empresa Confidencial",
+                skills: ["Next.js", "Node.js", "Java", "MongoDB", "Git"],
+                desc: "Manejo de servicios cloud (Lambdas) y APIs REST/GraphQL.",
+                location: "Tacna/Remoto"
+            },
+             {
+                role: "Practicante Unidad Registral",
+                company: "SUNARP",
+                skills: ["Ofimática", "Inglés Básico"],
+                desc: "Convocatoria N° 032-2025. Oportunidad en el sector público.",
+                location: "Arequipa"
+            }
+        ];
+
+        // --- FUNCIONES DE RENDERIZADO ---
+
+        function loadScholarships() {
+            const container = document.getElementById('scholarships-container');
+            let html = '';
+            scholarships.forEach(s => {
+                html += `
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-red-800 hover:shadow-xl transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-xs font-bold text-red-800 bg-red-100 px-2 py-1 rounded uppercase">${s.type}</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">${s.title}</h3>
+                    <p class="text-sm text-gray-600 mb-4">${s.description}</p>
+                    <div class="bg-gray-50 p-3 rounded text-sm">
+                        <strong>Requisitos:</strong> ${s.req}
+                    </div>
+                </div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        function loadJobs() {
+            const container = document.getElementById('jobs-container');
+            let html = '';
+            jobs.forEach(j => {
+                // Generar etiquetas de skills
+                let skillsHtml = j.skills.map(skill => 
+                    `<span class="inline-block bg-gray-200 text-gray-700 rounded-full px-3 py-1 text-xs font-semibold mr-2 mb-2">#${skill}</span>`
+                ).join('');
+
+                html += `
+                <div class="bg-white p-6 rounded-lg shadow hover:border-gray-400 border border-transparent transition">
+                    <div class="flex justify-between">
+                        <h3 class="text-lg font-bold text-gray-900">${j.role}</h3>
+                        <span class="text-sm text-gray-500"><i class="fa-solid fa-location-dot"></i> ${j.location}</span>
+                    </div>
+                    <p class="text-indigo-600 font-semibold text-sm mb-3">${j.company}</p>
+                    <p class="text-sm text-gray-600 mb-4">${j.desc}</p>
+                    <div class="mb-2">
+                        ${skillsHtml}
+                    </div>
+                </div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        // --- LÓGICA DE TABS (Trámites) ---
+        function switchTab(tabName) {
+            // Ocultar contenidos
+            document.getElementById('content-virtual').classList.add('hidden');
+            document.getElementById('content-presencial').classList.add('hidden');
+            
+            // Resetear botones
+            document.getElementById('btn-virtual').classList.remove('tab-active');
+            document.getElementById('btn-presencial').classList.remove('tab-active');
+
+            // Activar seleccionado
+            document.getElementById(`content-${tabName}`).classList.remove('hidden');
+            document.getElementById(`btn-${tabName}`).classList.add('tab-active');
+        }
+
+        // Inicializar
+        document.addEventListener('DOMContentLoaded', () => {
+            loadScholarships();
+            loadJobs();
+        });
+    </script>
+</body>
+</html>
